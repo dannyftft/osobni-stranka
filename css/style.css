@@ -214,8 +214,22 @@ a:focus {
     aside  { grid-area: aside; }
     footer { grid-area: footer; }
 }
+
 @media (prefers-color-scheme: dark) {
-  /* TODO */
+:root {
+    --colormaintext: #e2ede5;
+    --colorbackground: #141a16;
+    --cardcolor: #1d2420;
+    --colortext:#95a399;
+    --border-color: #333;
+    --card-shadow: rgba(255, 255, 255, 0.1);
+    --link-color: #81c784;
+    --nav-color: #16201a;
+    --nav-text: #e2ede5;
+    --caption-color: #95a399;
+    --header-accent: #243026;
+
+    }
 }
 @media (prefers-contrast: more) {
     /* TODO */
