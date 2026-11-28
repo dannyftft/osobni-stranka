@@ -18,12 +18,17 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: Arial, sans-serif;
     line-height: 1.6;
     color: var(--colortext);
     background: var(--colorbackground);
     min-height: 100%;
+    scroll-behavior: smooth;
 }
 
 header,
@@ -47,7 +52,7 @@ nav {
 nav ul {
     list-style: none;
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
 }
 
 nav a {
@@ -70,7 +75,7 @@ main {
     padding: 1rem;
 }
 
-h1 { font-size: 1.75rem; }
+h1 { font-size: 1.75rem; color: var(--colormaintext)}
 h2 { font-size: 1.4rem; color: var(--colormaintext); margin-bottom: 1rem; }
 h3 { font-size: 1.1rem; color: var(--colormaintext); }
 
@@ -80,11 +85,13 @@ main section {
 
 main img,
 .card img {
-    max-width: 100%;
+    display: block;
+    width: 100%;
     height: auto;
     margin: 1rem 0;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
 }
-
 .card {
     padding: 1rem;
     border: 1px solid var(--border-color);
@@ -157,21 +164,61 @@ a:focus {
 }
 
 @media (min-width: 40em) {
-  /* TODO */
+  body {
+        display: flex;
+        flex-direction: column;
+    }
+    h1 { font-size: 1.4rem; }
+    h2 { font-size: 1.2rem; }
+    .card { padding: 0.75rem; }
 }
 @media (min-width: 60em) {
-  /* TODO */
+  body {
+        display: grid;
+        grid-template-areas:
+            "header header"
+            "nav    nav"
+            "aside  main"
+            "footer footer";
+
+        grid-template-columns: 1fr 2fr;
+        grid-template-rows: auto auto 1fr auto;
+  }
+  header { grid-area: header; }
+  nav    { grid-area: nav; }
+  main   { grid-area: main; }
+  aside  { grid-area: aside; }
+  footer { grid-area: footer; }
+
+  nav ul {
+      flex-direction: row;
+  }
+  nav ul li { flex: 1; }
+  nav a { text-align: center; }
 }
+
 @media (min-width: 80em) {
-  /* TODO */
+  body {
+        display: grid;
+        grid-template-areas:
+            "header header header"
+            "aside  main   nav"
+            "footer footer footer";
+        grid-template-columns: 1fr 2fr 1fr;
+        grid-template-rows: auto 1fr auto;
+        /*gap: 1.5rem;*/
+    }
+    header { grid-area: header; }
+    nav    { grid-area: nav; }
+    main   { grid-area: main; }
+    aside  { grid-area: aside; }
+    footer { grid-area: footer; }
 }
 @media (prefers-color-scheme: dark) {
-  :root {
-    /* TODO */
-  }
+  /* TODO */
 }
 @media (prefers-contrast: more) {
-  /* TODO */
+    /* TODO */
 }
 @media (prefers-reduced-motion: reduce) {
   /* TODO */
