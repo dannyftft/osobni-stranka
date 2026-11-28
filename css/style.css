@@ -157,6 +157,7 @@ a:focus {
     text-decoration: none;
     border-radius: 0 0 4px 4px;
     z-index: 10;
+    backdrop-filter: blur(4px);
 }
 
 .skip-link:focus {
@@ -273,8 +274,20 @@ a:focus {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  .skip-link,
+  .card,
+  header,
+  footer,
+  nav {
+    backdrop-filter: none;
+  }
+
+  header,
+  footer {
+    background: var(--header-accent);
+  }
 }
+
 @media (forced-colors: active) {
   /* TODO */
 }
