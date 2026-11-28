@@ -38,6 +38,7 @@ footer {
     color: var(--nav-text);
     text-align: center;
     padding: 1.5rem 1rem;
+    h1 {color: white;}
 }
 
 header p {
@@ -173,6 +174,7 @@ a:focus {
     h2 { font-size: 1.2rem; }
     .card { padding: 0.75rem; }
 }
+
 @media (min-width: 60em) {
   body {
         display: grid;
@@ -246,7 +248,6 @@ a:focus {
     --caption-color: #000000;
     --header-accent: #000000;
   }
-
   header,
   footer,
   caption,
@@ -254,8 +255,8 @@ a:focus {
   tbody th {
     background: var(--colorbackground);
     background-image: none;
-    color: var(--colormaintext);
-  }
+    color: var(--colormaintext); 
+  }   
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -281,11 +282,6 @@ a:focus {
   nav {
     backdrop-filter: none;
   }
-
-  header,
-  footer {
-    background: var(--header-accent);
-  }
 }
 
 @media (forced-colors: active) {
@@ -304,5 +300,21 @@ a:focus {
   nav a:focus-visible {
     outline: 3px solid Highlight;
     outline-offset: 2px;
+  }
+}
+
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --colormaintext: #ffffff;
+    --colorbackground: #000000;
+    --cardcolor: #000000;
+    --colortext: #ffffff;
+    --border-color: #ffffff;
+    --card-shadow: none;
+    --link-color: #ffff00;
+    --nav-color: #000000;
+    --nav-text: #ffffff;
+    --caption-color: #ffffff;
+    --header-accent: #000000;
   }
 }
