@@ -2,13 +2,13 @@
     --colormaintext: #2c3e50;
     --colorbackground: #f5f2ec;
     --cardcolor: #fff;
-    --colortext: #333;
-    --border-color: #ccc;
+    --colortext: #222;
+    --border-color: #767676;
     --card-shadow: rgba(0, 0, 0, 0.1);
-    --link-color: #0000ff;
+    --link-color: #1d4ed8;
     --nav-color: #34495e;
     --nav-text: #fff;
-    --caption-color: #555;
+    --caption-color: #444;
     --header-accent: #2c3e50;
 }
 
@@ -223,13 +223,13 @@ a:focus {
     --colormaintext: #e2ede5;
     --colorbackground: #141a16;
     --cardcolor: #1d2420;
-    --colortext:#95a399;
-    --border-color: #333;
+    --colortext:#d5dfd8;
+    --border-color: #6b7d70;
     --card-shadow: rgba(255, 255, 255, 0.1);
-    --link-color: #81c784;
+    --link-color: #86efac;
     --nav-color: #16201a;
     --nav-text: #e2ede5;
-    --caption-color: #95a399;
+    --caption-color: #d5dfd8;
     --header-accent: #243026;
 
     }
