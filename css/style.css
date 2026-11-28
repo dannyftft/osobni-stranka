@@ -289,5 +289,20 @@ a:focus {
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+  .card {
+    border: 2px solid CanvasText;
+    background: Canvas;
+    color: CanvasText;
+    box-shadow: none;
+  }
+
+  .card img {
+    border: 1px solid CanvasText;
+  }
+
+  a:focus-visible,
+  nav a:focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 2px;
+  }
 }
