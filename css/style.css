@@ -258,8 +258,20 @@ a:focus {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  /* TODO */
+  html {
+    scroll-behavior: auto;
+  }
+
+  .card,
+  .card:hover,
+  nav a,
+  a {
+    transition: none;
+    animation: none;
+    transform: none;
+  }
 }
+
 @media (prefers-reduced-transparency: reduce) {
   /* TODO */
 }
