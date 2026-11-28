@@ -232,8 +232,31 @@ a:focus {
     }
 }
 @media (prefers-contrast: more) {
-    /* TODO */
+  :root {
+    --colormaintext: #000000;
+    --colorbackground: #ffffff;
+    --cardcolor: #ffffff;
+    --colortext: #000000;
+    --border-color: #000000;
+    --card-shadow: none;
+    --link-color: #0000ee;
+    --nav-color: #000000;
+    --nav-text: #ffffff;
+    --caption-color: #000000;
+    --header-accent: #000000;
+  }
+
+  header,
+  footer,
+  caption,
+  thead th,
+  tbody th {
+    background: var(--colorbackground);
+    background-image: none;
+    color: var(--colormaintext);
+  }
 }
+
 @media (prefers-reduced-motion: reduce) {
   /* TODO */
 }
