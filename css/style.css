@@ -2,13 +2,13 @@
     --colormaintext: #2c3e50;
     --colorbackground: #f5f2ec;
     --cardcolor: #fff;
-    --colortext: #333;
-    --border-color: #ccc;
+    --colortext: #222;
+    --border-color: #767676;
     --card-shadow: rgba(0, 0, 0, 0.1);
-    --link-color: #0000ff;
+    --link-color: #1d4ed8;
     --nav-color: #34495e;
     --nav-text: #fff;
-    --caption-color: #555;
+    --caption-color: #444;
     --header-accent: #2c3e50;
 }
 
@@ -57,10 +57,13 @@ nav ul {
 }
 
 nav a {
-    display: block;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
     color: var(--nav-text);
     text-decoration: none;
-    padding: 1rem;
+    padding: 0.75rem 1rem;
 }
 
 nav a:hover {
@@ -80,8 +83,10 @@ h1 { font-size: 1.75rem; color: var(--colormaintext)}
 h2 { font-size: 1.4rem; color: var(--colormaintext); margin-bottom: 1rem; }
 h3 { font-size: 1.1rem; color: var(--colormaintext); }
 
-main section {
+main section,
+section[id] {
     margin-bottom: 2rem;
+    scroll-margin-top: 2rem;
 }
 
 main img,
@@ -155,6 +160,7 @@ a:focus {
     background: var(--nav-color);
     color: var(--nav-text);
     padding: 0.5rem 1rem;
+    min-height: 44px;
     text-decoration: none;
     border-radius: 0 0 4px 4px;
     z-index: 10;
@@ -223,13 +229,13 @@ a:focus {
     --colormaintext: #e2ede5;
     --colorbackground: #141a16;
     --cardcolor: #1d2420;
-    --colortext:#95a399;
-    --border-color: #333;
+    --colortext:#d5dfd8;
+    --border-color: #6b7d70;
     --card-shadow: rgba(255, 255, 255, 0.1);
-    --link-color: #81c784;
+    --link-color: #86efac;
     --nav-color: #16201a;
     --nav-text: #e2ede5;
-    --caption-color: #95a399;
+    --caption-color: #d5dfd8;
     --header-accent: #243026;
 
     }
